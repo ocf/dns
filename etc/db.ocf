@@ -10,7 +10,7 @@
 
 ; ns.ocf is master server and hostmaster@ocf is technical contact
 @ IN SOA ns.ocf.berkeley.edu. hostmaster.ocf.berkeley.edu. (
-2026111800 ; serial number
+2026112800 ; serial number
                          1d         ; slave refresh schedule interval
                          30m        ; slave retry on failure interval
                          4w         ; slave expiration of zone data
@@ -920,6 +920,11 @@ fishpaper	IN AAAA	2607:f140:8801::1:109
 _acme-challenge.pufferfish	IN CNAME	_acme-challenge.pufferfish.letsencrypt.ocf.io.
 pufferfish	IN A	169.229.226.110
 pufferfish	IN AAAA	2607:f140:8801::1:110
+
+; old-vaultwarden (server)
+_acme-challenge.old-vaultwarden	IN CNAME	_acme-challenge.old-vaultwarden.letsencrypt.ocf.io.
+old-vaultwarden	IN A	169.229.226.111
+old-vaultwarden	IN AAAA	2607:f140:8801::1:111
 
 ; advection (server)
 _acme-challenge.advection	IN CNAME	_acme-challenge.advection.letsencrypt.ocf.io.
