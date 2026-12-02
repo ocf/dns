@@ -10,7 +10,7 @@
 
 ; ns.ocf is master server and hostmaster@ocf is technical contact
 @ IN SOA ns.ocf.berkeley.edu. hostmaster.ocf.berkeley.edu. (
-2026112800 ; serial number
+2026120100 ; serial number
                          1d         ; slave refresh schedule interval
                          30m        ; slave retry on failure interval
                          4w         ; slave expiration of zone data
@@ -921,11 +921,6 @@ _acme-challenge.pufferfish	IN CNAME	_acme-challenge.pufferfish.letsencrypt.ocf.i
 pufferfish	IN A	169.229.226.110
 pufferfish	IN AAAA	2607:f140:8801::1:110
 
-; old-vaultwarden (server)
-_acme-challenge.old-vaultwarden	IN CNAME	_acme-challenge.old-vaultwarden.letsencrypt.ocf.io.
-old-vaultwarden	IN A	169.229.226.111
-old-vaultwarden	IN AAAA	2607:f140:8801::1:111
-
 ; advection (server)
 _acme-challenge.advection	IN CNAME	_acme-challenge.advection.letsencrypt.ocf.io.
 advection	IN A	169.229.226.126
@@ -1429,6 +1424,11 @@ quarantine	IN AAAA	2607:f140:8801::1:241
 _acme-challenge.night	IN CNAME	_acme-challenge.night.letsencrypt.ocf.io.
 night	IN A	169.229.226.242
 night	IN AAAA	2607:f140:8801::1:242
+
+; old-vaultwarden (server)
+_acme-challenge.old-vaultwarden	IN CNAME	_acme-challenge.old-vaultwarden.letsencrypt.ocf.io.
+old-vaultwarden	IN A	169.229.226.242
+old-vaultwarden	IN AAAA	2607:f140:8801::1:242
 
 ; falsevacuum (staffvm)
 _acme-challenge.falsevacuum	IN CNAME	_acme-challenge.falsevacuum.letsencrypt.ocf.io.
