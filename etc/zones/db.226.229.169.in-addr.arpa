@@ -12,7 +12,7 @@ $ORIGIN 226.229.169.in-addr.arpa.
 $TTL 1d
 
 @ IN SOA ns.ocf.berkeley.edu. hostmaster.ocf.berkeley.edu. (
-2026121800 ; serial number
+2026121801 ; serial number
                          1d         ; slave refresh schedule interval
                          30m        ; slave retry on failure interval
                          4w         ; slave expiration of zone data
@@ -136,6 +136,7 @@ $TTL 1d
 109 IN PTR fishpaper.OCF.Berkeley.EDU.
 110 IN PTR pufferfish.OCF.Berkeley.EDU.
 111 IN PTR dev-kobudai.OCF.Berkeley.EDU.
+112 IN PTR dev-kobudai-mgmt.OCF.Berkeley.EDU.
 126 IN PTR advection.OCF.Berkeley.EDU.
 127 IN PTR tule.OCF.Berkeley.EDU.
 129 IN PTR koi.OCF.Berkeley.EDU.
